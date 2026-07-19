@@ -1,0 +1,17 @@
+{
+  "name": "trivia-game",
+  "version": "1.0.0",
+  "description": "Interactive JavaScript trivia game",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@inquirer/prompts": "^8.5.2"
+  }
+}
